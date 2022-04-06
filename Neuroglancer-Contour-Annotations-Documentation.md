@@ -76,6 +76,7 @@
   | edit polygon vertex      | left mouse click | edit mode|
   | add vertex to polygon    | control+alt+left mouse click | edit mode|
   | delete vertex of polygon | control+alt+right mouse click | edit mode|
+  | select polygon | control+right mouse click | draw/edit/no op mode|
   | translate polygon      | shift+left mouse click | edit mode|
   | clone polygon      | control+c (polygon needs to be selected first) | draw/edit mode|
   | rotate polygon      | key r / key e (polygon needs to be selected first) | edit mode|
