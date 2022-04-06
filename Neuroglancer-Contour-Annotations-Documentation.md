@@ -13,9 +13,9 @@
  ### Close volume session
   - Once the user is done with drawing/editing the polygons of the volume currently active in the session, user can close the volume session by doing a `left click` on the **V** shape icon in the toolbar of annotations tab and finally do a `left click` on `Close current active session`.
   - **Insert demo gif to close an active session**
- ### Polygon modes & controls
+ ### Polygon modes
   - Once a volume session is active, user can switch between different modes, each mode has its own set of functionalities to draw/edit polygons of the volume. User can see the mode they are currently in the top right corner of the neuroglancer window.
-  #### Controls
+  #### Controls to switch between modes
    - If the user is currently in `no op mode` or `edit mode`, pressing `control+z` takes them to `draw mode`.
    - If the user is currently in `no op mode`, pressing `control+z` takes them to `draw mode`.
    - If the user is currently in `no op mode` or `draw mode`, pressing `control+x` takes them to `edit mode`.
@@ -64,6 +64,10 @@
     - `Rotate factor` value denotes the number of degrees the polygon rotates with rotate operation.
     - **Insert gif**
 
-#### No op mode
-- Currently in draw/edit mode user **DOES NOT** have the ability to move around the section by dragging the mouse, in `no op mode` user has the ability to move around the section by dragging the mouse.
-- **Insert no op mode gif**
+  #### No op mode
+   - Currently in draw/edit mode user **DOES NOT** have the ability to move around the section by dragging the mouse, in `no op mode` user has the ability to move around the section by dragging the mouse.
+   - **Insert no op mode gif**
+  #### Cheat sheet
+   - A table listing all controls, columns: function, keys, available in which modes, 
+
+
