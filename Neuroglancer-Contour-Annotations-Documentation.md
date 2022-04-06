@@ -67,7 +67,7 @@
   #### No op mode
    - Currently in draw/edit mode user **DOES NOT** have the ability to move around the section by dragging the mouse, in `no op mode` user has the ability to move around the section by dragging the mouse.
    - **Insert no op mode gif**
-  #### Cheat sheet
-   - A table listing all controls, columns: function, keys, available in which modes, 
+ ### Cheat sheet
+  - A table listing all controls, columns: function, keys, available in which modes, 
 
 
