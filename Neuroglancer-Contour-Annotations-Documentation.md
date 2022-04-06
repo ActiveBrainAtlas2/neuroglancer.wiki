@@ -68,6 +68,17 @@
    - Currently in draw/edit mode user **DOES NOT** have the ability to move around the section by dragging the mouse, in `no op mode` user has the ability to move around the section by dragging the mouse.
    - **Insert no op mode gif**
  ### Cheat sheet
-  - A table listing all controls, columns: function, keys, available in which modes, 
+  | Function    | Key | mode |
+  | ----------- | ----------- | ------ |
+  | draw polygon vertex     | left mouse click       | draw mode|
+  | close polygon      | right mouse click       | draw mode|
+  | undo last vertex      | key z       | draw mode|
+  | edit polygon vertex      | left mouse click | edit mode|
+  | add vertex to polygon    | control+alt+left mouse click | edit mode|
+  | delete vertex of polygon | control+alt+right mouse click | edit mode|
+  | translate polygon      | shift+left mouse click | edit mode|
+  | clone polygon      | control+c (polygon needs to be selected first) | draw/edit mode|
+  | rotate polygon      | key r / key e (polygon needs to be selected first) | edit mode|
+  | scale polygon      | control+'+' / control+'-' (polygon needs to be selected first) | edit mode|
 
 
