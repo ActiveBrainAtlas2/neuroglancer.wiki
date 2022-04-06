@@ -81,5 +81,9 @@
   | clone polygon      | control+c (polygon needs to be selected first) | draw/edit mode|
   | rotate polygon      | key r / key e (polygon needs to be selected first) | edit mode|
   | scale polygon      | control+'+' / control+'-' (polygon needs to be selected first) | edit mode|
+  | switch edit/noop -> draw mode    | control+z | edit/noop mode|
+  | switch draw/noop -> edit mode    | control+x | draw/noop mode|
+  | switch draw -> noop mode    | control+z | draw mode|
+  | switch edit -> noop mode    | control+x | edit mode|
 
 
