@@ -5,14 +5,17 @@
  ### Start a new volume
   - To start a new volume `left click` on the **V** shape icon in the toolbar of annotations tab.
   - User has the option to select a `landmark` and `color` for the volume and finally do a `left click` on `Start a new volume`.
-  - **Insert demo gif1 to start a new volume**
+
+![demo1](https://user-images.githubusercontent.com/25129274/162325984-2ac75191-b585-4912-b59d-40fcbf908e1a.gif)
  ### Edit an existing volume
   - To edit an existing volume, user needs to first select the volume. To select the volume, `left click` on the volume in the list of annotations displayed and make sure its `pinned`.
   - Once the volume is selected, `left click` on the **V** shape icon in the toolbar of annotations tab and finally do a `left click` on `Edit selected volume`.
-  - **Insert demo gif2 to edit a new volume**
+
+![demo2](https://user-images.githubusercontent.com/25129274/162326075-ac3cb62a-5dc4-423a-b3bf-8856e0d1fdf6.gif)
  ### Close volume session
   - Once the user is done with drawing/editing the polygons of the volume currently active in the session, user can close the volume session by doing a `left click` on the **V** shape icon in the toolbar of annotations tab and finally do a `left click` on `Close current active session`.
-  - **Insert demo gif3 to close an active session**
+
+![demo3](https://user-images.githubusercontent.com/25129274/162326139-9bbb0435-eead-4fba-86d8-fd148bf89af8.gif)
  ### Polygon modes
   - Once a volume session is active, user can switch between different modes, each mode has its own set of functionalities to draw/edit polygons of the volume. User can see the mode they are currently in the top right corner of the neuroglancer window.
   #### Controls to switch between modes
@@ -23,13 +26,16 @@
   #### Draw mode
   - Draw Polygon [`left click`]
     - To start drawing a polygon, user can do simply do a `left click` to insert vertices on the section.
-    - **Insert gif4**
   - Close Polygon [`right click`]
     - After user has drawn all the vertices, user can close the polygon by simply doing a `right click`.
-    - **Insert gif5**
+
+![demo4_5](https://user-images.githubusercontent.com/25129274/162326231-7ee4facb-a9ae-4ed7-964b-b3326391e18a.gif)
+
   - Undo [`key z`]
     - To undo last drawn vertex, user can press 'z' on the keyboard to delete the last vertex on the section.
-    - **Insert gif6**
+
+![demo6](https://user-images.githubusercontent.com/25129274/162326314-6151bb41-4807-4a64-96d0-766277ac927f.gif)
+
   #### Edit mode
    - Edit polygon vertices [`left click`]
      - To edit position of a polygon vertex, simply do a `left click` on the vertex and drag the mouse to move the vertex around in the section.
