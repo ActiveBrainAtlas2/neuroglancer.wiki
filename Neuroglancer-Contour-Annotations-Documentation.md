@@ -73,7 +73,7 @@
   #### No op mode
    - Currently in draw/edit mode user **DOES NOT** have the ability to move around the section by dragging the mouse, in `no op mode` user has the ability to move around the section by dragging the mouse.
    - **Insert no op mode gif15**
- ### Cheat sheet
+ ### Control sheet
   | Function    | Key | mode |
   | ----------- | ----------- | ------ |
   | draw polygon vertex     | left mouse click       | draw mode|
