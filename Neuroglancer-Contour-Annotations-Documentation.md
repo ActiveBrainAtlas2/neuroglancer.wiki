@@ -19,10 +19,10 @@
  ### Polygon modes
   - Once a volume session is active, user can switch between different modes, each mode has its own set of functionalities to draw/edit polygons of the volume. User can see the mode they are currently in the top right corner of the neuroglancer window.
   #### Controls to switch between modes
-   - If the user is currently in `no op mode` or `edit mode`, pressing `control+z` takes them to `draw mode`.
-   - If the user is currently in `no op mode`, pressing `control+z` takes them to `draw mode`.
-   - If the user is currently in `no op mode` or `draw mode`, pressing `control+x` takes them to `edit mode`.
-   - If the user is currently in `edit mode`, pressing `control+x` takes them to `no op mode`.
+   - If the user is currently in `view mode` or `edit mode`, pressing `control+z` takes them to `draw mode`.
+   - If the user is currently in `view mode`, pressing `control+z` takes them to `draw mode`.
+   - If the user is currently in `view mode` or `draw mode`, pressing `control+x` takes them to `edit mode`.
+   - If the user is currently in `edit mode`, pressing `control+x` takes them to `view mode`.
   #### Draw mode
   - Draw Polygon [`left click`]
     - To start drawing a polygon, user can do simply do a `left click` to insert vertices on the section.
@@ -71,8 +71,8 @@
     - **Insert gif14**
 
   #### No op mode
-   - Currently in draw/edit mode user **DOES NOT** have the ability to move around the section by dragging the mouse, in `no op mode` user has the ability to move around the section by dragging the mouse.
-   - **Insert no op mode gif15**
+   - Currently in draw/edit mode user **DOES NOT** have the ability to move around the section by dragging the mouse, in `view mode` user has the ability to move around the section by dragging the mouse.
+   - **Insert view mode gif15**
  ### Control sheet
   | Function    | Key | mode |
   | ----------- | ----------- | ------ |
@@ -82,14 +82,14 @@
   | edit polygon vertex      | left mouse click | edit mode|
   | add vertex to polygon    | control+alt+left mouse click | edit mode|
   | delete vertex of polygon | control+alt+right mouse click | edit mode|
-  | select polygon | control+right mouse click | draw/edit/no op mode|
+  | select polygon | control+right mouse click | draw/edit/view mode|
   | translate polygon      | shift+left mouse click | edit mode|
   | clone polygon      | control+c (polygon needs to be selected first) | draw/edit mode|
   | rotate polygon      | key r / key e (polygon needs to be selected first) | edit mode|
   | scale polygon      | control+'+' / control+'-' (polygon needs to be selected first) | edit mode|
-  | switch edit/noop -> draw mode    | control+z | edit/noop mode|
-  | switch draw/noop -> edit mode    | control+x | draw/noop mode|
-  | switch draw -> noop mode    | control+z | draw mode|
-  | switch edit -> noop mode    | control+x | edit mode|
+  | switch edit/view -> draw mode    | control+z | edit/view mode|
+  | switch draw/view -> edit mode    | control+x | draw/view mode|
+  | switch draw -> view mode    | control+z | draw mode|
+  | switch edit -> view mode    | control+x | edit mode|
 
 
