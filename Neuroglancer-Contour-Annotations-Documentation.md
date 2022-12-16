@@ -39,36 +39,28 @@
   #### Edit mode
    - Edit polygon vertices [`left click`]
      - To edit position of a polygon vertex, simply do a `left click` on the vertex and drag the mouse to move the vertex around in the section.
-     - **Insert gif7**
 
    **NOTE: To edit vertices make sure that the vertices are big enough (have good amount of size and border width), these parameters can be adjusted in the `Rendering Tab` in the top right corner.
   - Add a vertex to polygon [`control+alt+left click`]
     - To add a vertex to the polygon, press `control+alt+left click` anywhere on the line segment of the polygon, a vertex will be added to the polygon at that position.
-    - **Insert gif8**
   - Delete a vertex of polygon [`control+alt+right click`]
     - To delete a vertex to the polygon, press `control+alt+right click` on the vertex of the polygon.
-    - **Insert gif9**
   - Translate Polygon [`shift+left click`]
     - To translate the polygon in the section, press `shift+left click` on any line segment of the polygon and drag the mouse with `left click` pressed.
-    - **Insert gif10**
   - Clone Polygon [`control+c`]
     - To clone a polygon, the polygon needs to be selected first using `control+right click` on the polygon or doing a `left click` on the polygon in the annotations tab. 
     - Once the polygon is selected user can press `control+c` to clone the polygon.
-    - **Insert gif11**
   - Rotate Polygon [`key r`, `key e`]
     - To rotate the polygon, the polygon needs to be selected first using `control+right click` on the polygon or doing a `left click` on the polygon in the annotations tab. 
     - Once the polygon is selected user can press `r`/`e` to rotate the polygon.
-    - **Insert gif12**
   - Scale Polygon [`control+'+'`, `control+'-'`]
     - To scale the polygon, the polygon needs to be selected first using `control+right click` on the polygon or doing a `left click` on the polygon in the annotations tab. 
     - Once the polygon is selected, user can press `control+'-'`/`control+'+'` to shrink/enlarge the polygon.
-    - **Insert gif13**
   - Polygon configuration
     - User can click on the `△` icon in the top right corner of the neuroglancer to open the polygon configuration.
     - `Clone section offset` value denotes the offset between current section and cloned section. For example: if the current section is `x` and offset value is `y`, the polygon will be cloned to `x+y` section.
     - `Scale factor` value denotes the percentage change in the polygon size with the scaling operation.
     - `Rotate factor` value denotes the number of degrees the polygon rotates with rotate operation.
-    - **Insert gif14**
 
   #### No op mode
    - Currently in draw/edit mode user **DOES NOT** have the ability to move around the section by dragging the mouse, in `view mode` user has the ability to move around the section by dragging the mouse.
