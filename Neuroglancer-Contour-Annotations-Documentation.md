@@ -6,9 +6,6 @@
   - To start a new volume `left click` on the **V** shape icon in the toolbar of annotations tab.
   - The user must select a `landmark` and a `color` for the volume and finally do a `left click` on `Start a new volume`.
 
-https://github.com/ActiveBrainAtlas2/neuroglancer/assets/7785741/5b6108e1-0e1b-4703-b4da-b68d9ff29d8a
-
-
 ![demo1](https://user-images.githubusercontent.com/25129274/162325984-2ac75191-b585-4912-b59d-40fcbf908e1a.gif)
  ### Edit an existing volume
   - To edit an existing volume, user needs to first select the volume. To select the volume, `left click` on the volume in the list of annotations displayed and make sure its `pinned`. (tge structure will be highlighted in a mauve color)
