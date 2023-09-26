@@ -4,11 +4,11 @@
  - More details about volume session can be found in this design document [here](https://docs.google.com/document/d/1EOX_WuVZP5M6tXFWuI4yugBwIK_FyXaIspZHmYeRKxo/edit?usp=sharing).
  ### Start a new volume
   - To start a new volume `left click` on the **V** shape icon in the toolbar of annotations tab.
-  - User has the option to select a `landmark` and `color` for the volume and finally do a `left click` on `Start a new volume`.
+  - The user must select a `landmark` and a `color` for the volume and finally do a `left click` on `Start a new volume`.
 
 ![demo1](https://user-images.githubusercontent.com/25129274/162325984-2ac75191-b585-4912-b59d-40fcbf908e1a.gif)
  ### Edit an existing volume
-  - To edit an existing volume, user needs to first select the volume. To select the volume, `left click` on the volume in the list of annotations displayed and make sure its `pinned`.
+  - To edit an existing volume, user needs to first select the volume. To select the volume, `left click` on the volume in the list of annotations displayed and make sure its `pinned`. (tge structure will be highlighted in a mauve color)
   - Once the volume is selected, `left click` on the **V** shape icon in the toolbar of annotations tab and finally do a `left click` on `Edit selected volume`.
 
 ![demo2](https://user-images.githubusercontent.com/25129274/162326075-ac3cb62a-5dc4-423a-b3bf-8856e0d1fdf6.gif)
