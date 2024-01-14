@@ -3,7 +3,7 @@
  - User will have the option of drawing/editing polygons **ONLY** belonging to the volume that is selected in the session. 
  - More details about volume session can be found in this design document [here](https://docs.google.com/document/d/1EOX_WuVZP5M6tXFWuI4yugBwIK_FyXaIspZHmYeRKxo/edit?usp=sharing).
  ### Start a new volume
-  - To start a new volume `left click` on the **V** shape icon in the toolbar of annotations tab.
+  - To start a new volume `left click` on the **VOL** shape icon in the toolbar of annotations tab.
   - The user must select a `landmark` and a `color` for the volume and finally do a `left click` on `Start a new volume`.
 
 ![demo1](https://user-images.githubusercontent.com/25129274/162325984-2ac75191-b585-4912-b59d-40fcbf908e1a.gif)
