@@ -9,11 +9,11 @@
 ![demo1](https://user-images.githubusercontent.com/25129274/162325984-2ac75191-b585-4912-b59d-40fcbf908e1a.gif)
  ### Edit an existing volume
   - To edit an existing volume, user needs to first select the volume. To select the volume, `left click` on the volume in the list of annotations displayed and make sure its `pinned`. (tge structure will be highlighted in a mauve color)
-  - Once the volume is selected, `left click` on the **V** shape icon in the toolbar of annotations tab and finally do a `left click` on `Edit selected volume`.
+  - Once the volume is selected, `left click` on the **VOL** shape icon in the toolbar of annotations tab and finally do a `left click` on `Edit selected volume`.
 
 ![demo2](https://user-images.githubusercontent.com/25129274/162326075-ac3cb62a-5dc4-423a-b3bf-8856e0d1fdf6.gif)
  ### Close volume session
-  - Once the user is done with drawing/editing the polygons of the volume currently active in the session, user can close the volume session by doing a `left click` on the **V** shape icon in the toolbar of annotations tab and finally do a `left click` on `Close current active session`.
+  - Once the user is done with drawing/editing the polygons of the volume currently active in the session, user can close the volume session by doing a `left click` on the **VOL** shape icon in the toolbar of annotations tab and finally do a `left click` on `Close current active session`.
 
 ![demo3](https://user-images.githubusercontent.com/25129274/162326139-9bbb0435-eead-4fba-86d8-fd148bf89af8.gif)
  ### Polygon modes
