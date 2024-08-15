@@ -1,3 +1,4 @@
+# This page has been deprecated. It is for the old Naga version!
 ## Volume session
  - To draw/edit polygons of a volume (structure) user needs to start a session selecting the corresponding volume.
  - User will have the option of drawing/editing polygons **ONLY** belonging to the volume that is selected in the session. 
